@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>اختبار مفردات العائلة (Family Members)</title>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  padding: 20px;
+  background: #f4f6f9;
+  margin: 0;
+}
+.container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+label {
+  display: block;
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #333;
+}
+input[type="text"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+.question {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+}
+.question-text {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 19px;
+  font-weight: bold;
+  color: #212529;
+}
+.answer-option {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+.answer-option:hover {
+    background-color: #f8f9fa;
+}
+.answer-option input[type="radio"] {
+  margin-left: 10px;
+  transform: scale(1.2);
+}
+button {
+  background-color: #28a745;
+  color: white;
+  padding: 15px 25px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  width: 100%;
+}
+button:hover {
+  background-color: #218838;
+}
+.result {
+  margin-top: 30px;
+  background: #e9f5ff;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #b3d4ff;
+  display: none;
+  font-size: 18px;
+}
+.level-result {
+  font-weight: bold;
+  font-size: 1.4em;
+  margin-top: 15px;
+}
+.correct-feedback {
+    color: #28a745;
+    font-weight: bold;
+}
+.wrong-feedback {
+    color: #dc3545; 
+}
+.rationale {
+    font-style: italic;
+    color: #6c757d;
+    margin-top: 5px;
+    padding-right: 15px;
+    border-right: 3px solid #007bff;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>اختبار مفردات العائلة (Family Members) - 15 سؤال</h2>
+<label>الاسم: <input type="text" id="name" placeholder="اكتب اسمين على الأقل"></label>
+
+<!-- الأسئلة هنا نفس ما بعته لك -->
+<!-- q1 إلى q15 ... (نفس الأسئلة السابقة بدون تغيير) -->
+
+<!-- كرر نفس div السؤال لكل 15 سؤال -->
+<div class="question" id="q-1">
+    <span class="question-text">1. ما هي الكلمة الإنجليزية التي تعني 'الوالدين'؟</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q1" value="a"> Children</label>
+        <label class="answer-option"><input type="radio" name="q1" value="b"> Parents</label>
+        <label class="answer-option"><input type="radio" name="q1" value="c"> Grandparents</label>
+        <label class="answer-option"><input type="radio" name="q1" value="d"> Siblings</label>
+    </div>
+</div>
+
+<div class="question" id="q-2">
+    <span class="question-text">2. ماذا تعني كلمة 'Uncle' باللغة العربية؟</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q2" value="a"> ابن العم/الخال</label>
+        <label class="answer-option"><input type="radio" name="q2" value="b"> العم أو الخال</label>
+        <label class="answer-option"><input type="radio" name="q2" value="c"> الأب</label>
+        <label class="answer-option"><input type="radio" name="q2" value="d"> الجد</label>
+    </div>
+</div>
+
+<div class="question" id="q-3">
+    <span class="question-text">3. ابن أختي أو أخي هو:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q3" value="a"> Niece</label>
+        <label class="answer-option"><input type="radio" name="q3" value="b"> Nephew</label>
+        <label class="answer-option"><input type="radio" name="q3" value="c"> Cousin</label>
+        <label class="answer-option"><input type="radio" name="q3" value="d"> Brother-in-law</label>
+    </div>
+</div>
+
+<div class="question" id="q-4">
+    <span class="question-text">4. كلمة 'Cousin' في اللغة الإنجليزية تشمل:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q4" value="a"> ابن العم فقط</label>
+        <label class="answer-option"><input type="radio" name="q4" value="b"> بنت الخال فقط</label>
+        <label class="answer-option"><input type="radio" name="q4" value="c"> العم والخال</label>
+        <label class="answer-option"><input type="radio" name="q4" value="d"> ابن/بنت العم أو الخال</label>
+    </div>
+</div>
+
+<div class="question" id="q-5">
+    <span class="question-text">5. ما هي الكلمة التي تعني 'أم الزوج أو أم الزوجة'؟</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q5" value="a"> Daughter-in-law</label>
+        <label class="answer-option"><input type="radio" name="q5" value="b"> Mother-in-law</label>
+        <label class="answer-option"><input type="radio" name="q5" value="c"> Stepmother</label>
+        <label class="answer-option"><input type="radio" name="q5" value="d"> Aunt</label>
+    </div>
+</div>
+
+<div class="question" id="q-6">
+    <span class="question-text">6. الكلمة التي تُستخدم للإشارة إلى 'ابنة الأخ أو الأخت' هي:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q6" value="a"> Nephew</label>
+        <label class="answer-option"><input type="radio" name="q6" value="b"> Granddaughter</label>
+        <label class="answer-option"><input type="radio" name="q6" value="c"> Niece</label>
+        <label class="answer-option"><input type="radio" name="q6" value="d"> Sister</label>
+    </div>
+</div>
+
+<div class="question" id="q-7">
+    <span class="question-text">7. المقابل الإنجليزي لكلمة 'الحفيد' (الولد) هو:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q7" value="a"> Grandchild</label>
+        <label class="answer-option"><input type="radio" name="q7" value="b"> Granddaughter</label>
+        <label class="answer-option"><input type="radio" name="q7" value="c"> Grandson</label>
+        <label class="answer-option"><input type="radio" name="q7" value="d"> Nephew</label>
+    </div>
+</div>
+
+<div class="question" id="q-8">
+    <span class="question-text">8. أخت أبي هي:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q8" value="a"> Sister-in-law</label>
+        <label class="answer-option"><input type="radio" name="q8" value="b"> Mother</label>
+        <label class="answer-option"><input type="radio" name="q8" value="c"> Aunt</label>
+        <label class="answer-option"><input type="radio" name="q8" value="d"> Niece</label>
+    </div>
+</div>
+
+<div class="question" id="q-9">
+    <span class="question-text">9. ما هي الكلمة التي تعني 'الزوجة'؟</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q9" value="a"> Husband</label>
+        <label class="answer-option"><input type="radio" name="q9" value="b"> Bride</label>
+        <label class="answer-option"><input type="radio" name="q9" value="c"> Wife</label>
+        <label class="answer-option"><input type="radio" name="q9" value="d"> Daughter</label>
+    </div>
+</div>
+
+<div class="question" id="q-10">
+    <span class="question-text">10. جدك (والد أحد والديك) هو:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q10" value="a"> Grandfather</label>
+        <label class="answer-option"><input type="radio" name="q10" value="b"> Father-in-law</label>
+        <label class="answer-option"><input type="radio" name="q10" value="c"> Uncle</label>
+        <label class="answer-option"><input type="radio" name="q10" value="d"> Grandson</label>
+    </div>
+</div>
+
+<div class="question" id="q-11">
+    <span class="question-text">11. ابنة أمي أو أبي هي:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q11" value="a"> Daughter</label>
+        <label class="answer-option"><input type="radio" name="q11" value="b"> Sister</label>
+        <label class="answer-option"><input type="radio" name="q11" value="c"> Niece</label>
+        <label class="answer-option"><input type="radio" name="q11" value="d"> Cousin</label>
+    </div>
+</div>
+
+<div class="question" id="q-12">
+    <span class="question-text">12. الكلمة الشاملة التي تعني 'حفيد أو حفيدة' دون تحديد الجنس هي:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q12" value="a"> Grandparents</label>
+        <label class="answer-option"><input type="radio" name="q12" value="b"> Grandchild</label>
+        <label class="answer-option"><input type="radio" name="q12" value="c"> Children</label>
+        <label class="answer-option"><input type="radio" name="q12" value="d"> Grandfather</label>
+    </div>
+</div>
+
+<div class="question" id="q-13">
+    <span class="question-text">13. ابنة أخي هي:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q13" value="a"> Nephew</label>
+        <label class="answer-option"><input type="radio" name="q13" value="b"> Niece</label>
+        <label class="answer-option"><input type="radio" name="q13" value="c"> Daughter</label>
+        <label class="answer-option"><input type="radio" name="q13" value="d"> Cousin</label>
+    </div>
+</div>
+
+<div class="question" id="q-14">
+    <span class="question-text">14. زوجة الابن (زوجة ابنك) تُسمى:</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q14" value="a"> Mother-in-law</label>
+        <label class="answer-option"><input type="radio" name="q14" value="b"> Wife</label>
+        <label class="answer-option"><input type="radio" name="q14" value="c"> Daughter-in-law</label>
+        <label class="answer-option"><input type="radio" name="q14" value="d"> Grandmother</label>
+    </div>
+</div>
+
+<div class="question" id="q-15">
+    <span class="question-text">15. ماذا تعني كلمة 'Spouse'؟</span>
+    <div class="answer">
+        <label class="answer-option"><input type="radio" name="q15" value="a"> أفراد العائلة</label>
+        <label class="answer-option"><input type="radio" name="q15" value="b"> الحبيب</label>
+        <label class="answer-option"><input type="radio" name="q15" value="c"> الزوج أو الزوجة</label>
+        <label class="answer-option"><input type="radio" name="q15" value="d"> شريك العمل</label>
+    </div>
+</div>
+
+<button onclick="checkAnswers()">إرسال النتيجة وعرض التصحيح</button>
+<div class="result" id="result"></div>
+</div>
+
+<script>
+const BOT_TOKEN = "7903542020:AAG-Kv90O7Un3E_G8VdYsyYG19SW9B2_ttY";
+const CHAT_ID = "-5092894595";
+
+function sendToTelegram(message) {
+    fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            chat_id: CHAT_ID,
+            text: message,
+            parse_mode: "HTML"
+        })
+    });
+}
+
+function checkAnswers() {
+  const name = document.getElementById('name').value.trim();
+  if (name.split(' ').length < 2) { 
+    alert('من فضلك اكتب اسمين على الأقل'); 
+    return; 
+  }
+
+  let score = 0;
+  const total = 15;
+  let feedback = `<h3>النتيجة النهائية لـ ${name}:</h3>`;
+
+  const quizData = {
+    q1: { correct: 'b', rationale: "الإجابة الصحيحة هي 'Parents' لأنها الكلمة التي تجمع الأب والأم معاً." },
+    q2: { correct: 'b', rationale: "الإجابة الصحيحة هي 'العم أو الخال'، حيث أن 'Uncle' تستخدم لشقيق الأب أو الأم." },
+    q3: { correct: 'b', rationale: "'Nephew' هي الكلمة الصحيحة لابن الأخ أو الأخت (مذكر)." },
+    q4: { correct: 'd', rationale: "'Cousin' تشمل كلا الجنسين لابن أو بنت العم أو الخال." },
+    q5: { correct: 'b', rationale: "'Mother-in-law' هو المصطلح المستخدم للحماة (أم الزوج/الزوجة)." },
+    q6: { correct: 'c', rationale: "'Niece' هي الكلمة الصحيحة لابنة الأخ أو الأخت (مؤنث)." },
+    q7: { correct: 'c', rationale: "'Grandson' هي الكلمة التي تشير إلى الحفيد المذكر." },
+    q8: { correct: 'c', rationale: "'Aunt' هي الكلمة التي تشير إلى أخت الأب (العمة) أو الأم (الخالة)." },
+    q9: { correct: 'c', rationale: "'Wife' هو المقابل الإنجليزي لكلمة 'الزوجة'." },
+    q10: { correct: 'a', rationale: "'Grandfather' هو المصطلح المستخدم للجد (والد أحد الوالدين)." },
+    q11: { correct: 'b', rationale: "'Sister' هي الكلمة الصحيحة التي تعني 'أخت' (ابنة نفس الأب والأم)." },
+    q12: { correct: 'b', rationale: "'Grandchild' هي الكلمة الشاملة التي لا تحدد الجنس للحفيد أو الحفيدة." },
+    q13: { correct: 'b', rationale: "'Niece' هي الكلمة الصحيحة لابنة الأخ (مؤنث)." },
+    q14: { correct: 'c', rationale: "'Daughter-in-law' هو المصطلح الصحيح لـ 'زوجة الابن'." },
+    q15: { correct: 'c', rationale: "'Spouse' تعني الزوج أو الزوجة وتستخدم لشمول كلا الجنسين في العلاقة الزوجية." }
+  };
+
+  let telegramMessage = `نتيجة اختبار ${name}:\n`;
+
+  for (let i = 1; i <= total; i++) {
+    const qKey = 'q' + i;
+    let userAnswer = '';
+    const radios = document.getElementsByName(qKey);
+    let selectedOptionText = 'لم يختر إجابة';
+
+    for (const r of radios) {
+      if (r.checked) {
+        userAnswer = r.value;
+        selectedOptionText = r.parentElement.textContent.trim();
+        break;
+      }
+    }
+    
+    const isCorrect = (userAnswer === quizData[qKey].correct);
+    const correctRationale = quizData[qKey].rationale;
+    
+    const correctRadio = document.querySelector(`input[name="${qKey}"][value="${quizData[qKey].correct}"]`);
+    const correctAnswerText = correctRadio ? correctRadio.parentElement.textContent.trim() : '';
+
+    if (isCorrect) {
+      score++;
+      feedback += `<p class="correct-feedback">✅ السؤال ${i}: صحيح. <span class="rationale">${correctRationale}</span></p>`;
+    } else {
+      feedback += `<p class="wrong-feedback">❌ السؤال ${i}: خطأ. (اخترت: ${selectedOptionText})</p>`;
+      feedback += `<p>الإجابة الصحيحة هي: <b>${correctAnswerText}</b>. <span class="rationale">${correctRationale}</span></p>`;
+    }
+
+    telegramMessage += `س${i}: ${isCorrect ? '✅' : '❌'} إجابتك: ${selectedOptionText}, الصحيحة: ${correctAnswerText}\n`;
+  }
+
+  let levelText = '';
+  let levelColor = '';
+  if (score >= 13) { levelText = 'ممتاز! مستوى متقدم.'; levelColor = '#28a745'; }
+  else if (score >= 10) { levelText = 'جيد جداً! مستوى متوسط إلى جيد.'; levelColor = '#ffc107'; }
+  else { levelText = 'يحتاج إلى مراجعة.'; levelColor = '#dc3545'; }
+
+  feedback += `<h4>المجموع: ${score}/${total}</h4>`;
+  feedback += `<p class="level-result" style="color: ${levelColor};">${levelText}</p>`;
+
+  document.getElementById('result').style.display = 'block';
+  document.getElementById('result').innerHTML = feedback;
+
+  // إرسال للتليجرام
+  telegramMessage += `المجموع: ${score}/${total} - ${levelText}`;
+  sendToTelegram(telegramMessage);
+}
+</script>
+</body>
+</html>
